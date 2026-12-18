@@ -3,7 +3,7 @@
 # 🦐 KRILLION 🦐
 ### *a dive into us*
 
-**Merry Christmas, Chen 🎄❤️**
+**Merry Christmas, cutie baby 🎄❤️**
 
 [**▼ BEGIN DESCENT ▼**](https://wakana-k98.github.io/ourkrillion/)
 
@@ -13,7 +13,7 @@
 
 ## 🌊 What is this?
 
-A tiny underwater trivia game, made just for you, about **us**.
+A version of Krillion I made just for you, about **us**.
 
 Seven questions. Twenty-five seconds each. One answer per round.
 The more niche the memory, the deeper you sink. 🫧
@@ -31,13 +31,10 @@ The more niche the memory, the deeper you sink. 🫧
 | | Tier | Depth |
 |:-:|---|:-:|
 | ⚪ | **Plankton** *(too obvious, it just floats)* | 10 m |
-| 🟠 | **Too Clever** | 15 m |
 | 🔵 | **Schooler** | 30 m |
 | 🔴 | **Rare** | 60 m |
 | 🟣 | **Deep Cut** | 85 m |
 | 🟡 | **One in a Krillion** | 100 m |
-
-A perfect dive is **700 m**. Text me your depth when you're done 👀
 
 ## ⚠️ Disclaimer
 
@@ -48,8 +45,6 @@ If you think something's missing, you're probably right. Tell me and I'll add it
 
 <div align="center">
 
-*Made with love (and way too many photo booth strips) by Kana* 💌
-
-<sub>A fan-made game inspired by <a href="https://krillion.io">Krillion</a>, built on a fan-made Deep Dive template. Not affiliated with Krillion.</sub>
+*Made with love by your cool and funny girlfriend* 💌
 
 </div>
